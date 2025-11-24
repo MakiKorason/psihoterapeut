@@ -1,6 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import Link from "next/link";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -26,22 +26,22 @@ export default function RootLayout({ children }) {
         <header className="bg-white shadow-md py-4">
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
        
-        <nav>
-          <ul className="flex gap-6 font-sans">
-            <li>
-              <a href="/oMeni" className="hover:text-blue-600" >O meni</a>
-            </li>
-            <li>
-              <a href="/blogovi" className="hover:text-blue-600">Blog</a>
-            </li>
-            <li>
-              <a href="/usluge" className="hover:text-blue-600">Usluge</a>
-            </li>
-            <li>
-              <a href="/contact" className="hover:text-blue-600">Kontakt</a>
-            </li>
-          </ul>
-        </nav>
+           <nav>
+      <ul className="flex gap-6 font-sans">
+        <li>
+          <Link href="/oMeni" className="hover:text-blue-600">O meni</Link>
+        </li>
+        <li>
+          <Link href="/blogovi" className="hover:text-blue-600">Blog</Link>
+        </li>
+        <li>
+          <Link href="/usluge" className="hover:text-blue-600">Usluge</Link>
+        </li>
+        <li>
+          <Link href="/contact" className="hover:text-blue-600">Kontakt</Link>
+        </li>
+      </ul>
+    </nav>
       </div>
 
         </header>
